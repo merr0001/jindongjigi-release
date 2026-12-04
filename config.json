@@ -1,6 +1,6 @@
 {
-  "ver": 20,
+  "ver": 21,
   "strength": {"lo": 3.0, "hi": 3.3, "edge": 3.4, "max": 3.4, "dbl": 3.72},
   "gyroLevel": false,
-  "app": {"code": 71, "name": "7.3", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.3 · 기록 설비별·지그 위치별 · 대각 궤적 3D · 4자리 다 재야 저장 · 정보 탭에서 설치"}
+  "app": {"code": 72, "name": "7.4", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.4 · 지그별 대각 궤적 (지난 기록 비교) · 정보 탭에서 설치"}
 }
