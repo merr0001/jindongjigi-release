@@ -1,6 +1,6 @@
 {
-  "ver": 17,
+  "ver": 18,
   "strength": {"lo": 3.0, "hi": 3.3, "edge": 3.4, "max": 3.4, "dbl": 3.72},
   "gyroLevel": false,
-  "app": {"code": 68, "name": "7.0", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.0 · 측정이 지그 4자리로 바뀜 · 정보 탭에서 설치"}
+  "app": {"code": 69, "name": "7.1", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.1 · 지그 10초 측정 · 전체 항목 기록 · 캡슐 2.3(온도) · 정보 탭에서 설치"}
 }
