@@ -1,6 +1,6 @@
 {
-  "ver": 23,
+  "ver": 24,
   "strength": {"lo": 3.0, "hi": 3.3, "edge": 3.4, "max": 3.4, "dbl": 3.72},
   "gyroLevel": false,
-  "app": {"code": 74, "name": "7.6", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.6 · 설비 가운데 측정 지그별 세기 예상 없앰 · 정보 탭에서 설치"}
+  "app": {"code": 75, "name": "7.7", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v7.7 · 설비 가운데 측정 얇은 게이지(Γ) · 칸 4개 · 정보 탭에서 설치"}
 }
