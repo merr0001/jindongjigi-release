@@ -1,6 +1,6 @@
 {
-  "ver": 27,
+  "ver": 28,
   "strength": {"lo": 3.0, "hi": 3.3, "edge": 3.4, "max": 3.4, "dbl": 3.72},
   "gyroLevel": false,
-  "app": {"code": 79, "name": "9.0", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v9.0 · 정보 탭에서 설치"}
+  "app": {"code": 80, "name": "9.1", "apk": "https://raw.githubusercontent.com/merr0001/jindongjigi-release/main/jindongjigi.apk", "note": "v9.1 · 정보 탭에서 설치"}
 }
